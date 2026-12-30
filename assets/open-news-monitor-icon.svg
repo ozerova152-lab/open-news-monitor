@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="30 30 180 180" role="img" aria-labelledby="title">
+<title id="title">Open News Monitor</title>
+<rect x="30" y="30" width="180" height="180" rx="38" fill="#175846"/>
+<g fill="none" stroke="#E0EEE4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M66 79 H91 L110 104"/>
+ <path d="M66 120 H110"/>
+ <path d="M66 161 H91 L110 136"/>
+</g>
+<g fill="#BCE4C1"><circle cx="66" cy="79" r="7"/><circle cx="66" cy="120" r="7"/><circle cx="66" cy="161" r="7"/></g>
+<path d="M120 68 H153 L180 95 V172 H120 Q112 172 112 164 V76 Q112 68 120 68 Z" fill="#F5F8F3"/>
+<path d="M153 68 V95 H180" fill="#BCE4C1"/>
+<g stroke="#175846" stroke-width="7" stroke-linecap="round">
+ <path d="M128 113 H164"/>
+ <path d="M128 130 H164"/>
+ <path d="M128 147 H151"/>
+</g>
+</svg>
